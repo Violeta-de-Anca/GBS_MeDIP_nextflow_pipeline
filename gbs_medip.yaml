@@ -1,0 +1,25 @@
+#####################################################
+###### General parameters for all the pipeline ######
+#####################################################
+
+threads  : 20
+outdir   : 'results'
+
+##############################################################################################
+###### demultiplex, in here please specify paths and variables for the demultiplexing ########
+##############################################################################################
+
+#specify where is the multiplexed folder
+multiplexed_fastq: "multiplexed_data/"
+#specify where is the barcode file list
+barcodes: "barcodes.txt"
+#specify which enzyme it has been used for the GBS-MeDIP
+enzyme: "pstI"
+#specify where the demultiplexed files are going to be stored
+output_folder_demultiplex: "results_mouse"
+#the demultiplexer
+radtag: "Stacks/2.62"
+
+###################################################################
+###### RangeCalling, where we get the windows of the library ######
+###################################################################
